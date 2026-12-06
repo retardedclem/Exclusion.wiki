@@ -1,5 +1,5 @@
 Welcome to the Exclusion wiki!
-`
+```
 options:
     2: &x&E&F&3&2&8&9
     1: &6&lExclusion &r>>
@@ -17,4 +17,4 @@ command /filter <text> <text>:
 on tab complete of "/filter":
 	set tab completions for position 1 to "add" and "remove"
 	set tab completions for position 2 to "%{filter::*}%"
-`
+```
